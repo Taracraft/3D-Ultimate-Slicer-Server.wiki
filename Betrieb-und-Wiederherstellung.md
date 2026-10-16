@@ -1,15 +1,7 @@
 # Betrieb und Wiederherstellung
 
-Vor Updates werden Image-Digest, Konfiguration und Datenstand erfasst. Auftraege werden kontrolliert angehalten; aktive Jobs und freigegebene Warteschlangeneintraege duerfen nicht unbeachtet bleiben. Eine konsistente Sicherung wird zurueckgelesen, bevor eine Migration beginnt.
+Konfiguration, Profile, Aufträge und Ergebnisse liegen in getrennten persistenten Verzeichnissen. Sie müssen auch nach einem Containerneustart erhalten bleiben.
 
-Code-Rollback und Daten-Restore sind verschiedene Schritte. Ein vorheriges Image kann ein neues Datenschema unter Umstaenden nicht lesen. Releasehinweise muessen deshalb kompatible Datenstaende und die notwendige Wiederherstellungsreihenfolge nennen.
+Vor einem Update die Verarbeitung pausieren und Konfiguration sowie Nutzdaten sichern. Engine-Generationen und Anwendungsdaten sind getrennt wiederherzustellen. Einen Rückweg erst nach Prüfung der passenden Versions- und Datenformate anwenden.
 
-Ein Containerneustart darf keine verwaisten Prozesse und keine scheinbar fertigen Teil-G-Codes hinterlassen. Slicing-Zustaende ohne bestaetigten Besitzer werden als Wiederherstellungsfall behandelt. Der Worker darf weder fremde Prozesse beenden noch einen vorhandenen Auftrag stillschweigend erneut slicen.
-
-Das Entfernen eines Containers entfernt nicht automatisch Benutzerdaten. Datenloeschung bleibt eine eigene bewusste Aktion. Geheimnisse und private Modelle machen auch Backups zu schutzbeduerftigen Dateien.
-
-Der ausfuehrliche Betriebsvertrag steht in OPERATIONS.md. Die echte Docker-Upgrade-/Restore-Abnahme ist noch offen.
-
-
----
-Dokumentationsquelle: [`14ae378a`](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/tree/14ae378a837685b8cbd9a41bcf03afe3c53b8144/Slicer-Server/wiki).
+[Betrieb](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/48fc0f68801389b49cc82561cf7963f913e3df8e/Slicer-Server/OPERATIONS.md) · [Wartung](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/48fc0f68801389b49cc82561cf7963f913e3df8e/Slicer-Server/MAINTENANCE.md) · [Datenhaltung](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/48fc0f68801389b49cc82561cf7963f913e3df8e/Slicer-Server/DATA_PERSISTENCE.md) · [Generationswechsel](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/48fc0f68801389b49cc82561cf7963f913e3df8e/Slicer-Server/PACKAGE_ACTIVATION.md)

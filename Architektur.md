@@ -1,13 +1,5 @@
 # Architektur
 
-Ultimate 3D Studio in Home Assistant verwaltet Oberflaeche, Galerie, Projekte, Profile und Auftraege. Ein separater Linux-Slicer fuehrt die aufwendige Verarbeitung aus. Der Entwicklungs-PC wird im Betrieb nicht benoetigt.
+Die HTTP-API nimmt Anfragen entgegen und verwaltet Aufträge. Der Worker verarbeitet sie in einem getrennten, netzwerklosen Container. Engine- und Profilverzeichnisse werden schreibgeschützt eingebunden. Konfiguration, Eingaben und Ergebnisse bleiben außerhalb des Images.
 
-Docker Compose wird den Slicer installieren. API, Auftragsverarbeitung und Engine bilden eine eigene Auslieferungseinheit ausserhalb des HA-Core-Containers. Die HA-Integration bleibt ueber HACS installierbar und speichert die Slicer-Verbindung serverseitig.
-
-Eine Containergrenze ersetzt keinen Schnittstellenvertrag. API-Kompatibilitaet, Dateiformate, Prozessbesitzer, Abbruch und Datenwiederherstellung werden explizit geprueft. Programmcode, Engine und Benutzerdaten bleiben getrennt. Verbindungspruefung, Slice, Druckerupload und Druckstart sind verschiedene Aktionen.
-
-Der Produktbereich heisst Slicer-Server im bestehenden Repository. Die gemeinsame Release-Basis bleibt main. Der Build sammelt heute noch bestehende kanonische Quelldateien ein; deren vollstaendige Entkopplung ist ein eigener Migrationsschritt.
-
-
----
-Dokumentationsquelle: [`14ae378a`](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/tree/14ae378a837685b8cbd9a41bcf03afe3c53b8144/Slicer-Server/wiki).
+Die Compose-Datei trennt Initialisierung, API und Worker. Der Docker-Socket gehört nicht in diese Laufzeitcontainer. Details stehen in [Laufzeitkonfiguration](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/48fc0f68801389b49cc82561cf7963f913e3df8e/Slicer-Server/RUNTIME_INSTALLATION.md) und [Berechtigungen](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/48fc0f68801389b49cc82561cf7963f913e3df8e/Slicer-Server/RUNTIME_PERMISSIONS.md).

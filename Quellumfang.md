@@ -1,21 +1,7 @@
-# Quellumfang und Repository
+# Quellcode und Verzeichnisse
 
-Das separate Slicer-Repo ist die vollständige versionierte Komponentenauslieferung,
-nicht länger nur das historische kleine Testarchiv. Es enthält alle vom nativen
-und Docker-Paketbauer benötigten Quellen und die zugehörigen Komponententests.
+Im Slicer-Repository stehen der Dienst, seine gemeinsam verwendeten Module, Paketwerkzeuge, Tests und Dokumentation. Die Pfade entsprechen dem Komponentenaufbau im Studio-Gesamtrepository.
 
-Die ausführliche Dateigruppen-/Ausschluss-/Aktualisierungsbeschreibung steht in
-[REPOSITORY_CONTENTS.md](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/14ae378a837685b8cbd9a41bcf03afe3c53b8144/Slicer-Server/REPOSITORY_CONTENTS.md). Die Manifestprüfung lautet
-ab Wurzel des eigenständigen Repos:
+Das Dateimanifest ermöglicht einen Größen- und Prüfsummenvergleich. Modelle, Aufträge, Konfiguration und Engine-Binaries werden nicht in dieses Quellpaket aufgenommen.
 
-```bash
-python3 Slicer-Server/build_repository.py --verify .
-```
-
-Modelle, Aufträge, aktive Secrets und Laufdaten werden privat gesichert, nicht
-in Git veröffentlicht. Engine-Binärdateien sind separate lizenz- und
-herkunftsgebundene Lieferartefakte. [Engine-Bestand](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Engine-Bestand).
-
-
----
-Dokumentationsquelle: [`14ae378a`](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/tree/14ae378a837685b8cbd9a41bcf03afe3c53b8144/Slicer-Server/wiki).
+[Repository-Aufbau](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/48fc0f68801389b49cc82561cf7963f913e3df8e/Slicer-Server/REPOSITORY_CONTENTS.md) · [Studio-Repository](https://github.com/Taracraft/3D-Ultimate-Center)
