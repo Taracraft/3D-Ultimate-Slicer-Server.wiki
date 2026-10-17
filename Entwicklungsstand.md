@@ -1,17 +1,17 @@
 # Entwicklungsstand
 
-Quellcode, Paketwerkzeuge und automatisierte Tests sind verfügbar. Der vollständige Runtime-Download mit Bambu Studio, PrusaSlicer und CuraEngine steht noch aus. Die Supervisor-App bietet deshalb noch kein freigegebenes Installationspaket an. Eine bestätigte vollständige Installation und ein fertiger Produktrelease lassen sich aus diesem Stand nicht ableiten.
+Der Quellrelease 0.1.0-alpha5 mit Programmquellen, Paketwerkzeugen und automatisierten Tests ist veröffentlicht. Der vollständige Runtime-Download mit Bambu Studio, PrusaSlicer und CuraEngine steht weiterhin aus. Die Supervisor-App bietet weiterhin kein freigegebenes Installationspaket an.
 
 ## Vorhandenes und offene Nachweise
 
 | Bereich | Einordnung |
 | --- | --- |
-| Programmquellen und Paketwerkzeuge | Grundlage für Aufbau und Prüfung verfügbar |
+| Programmquellen und Paketwerkzeuge | Im Quellrelease 0.1.0-alpha5 veröffentlicht |
 | Automatisierte Prüfungen | Nachweise für ihren jeweils konkreten Umfang |
 | Prüfimage | Prüfung von Quellen und Systempaketen; keine Slicing-Engines enthalten |
 | Vollständige Engine-Runtime | Veröffentlichung und Freigaben weiterhin offen |
 | Supervisor-App | Kein freigegebenes Installationspaket hinterlegt |
-| HACS | Struktur korrigiert; Release-Asset und tatsächliche Installation weiterhin offen |
+| HACS | Studio 6.0.0 im normalen Repositorymodus veröffentlicht; Testinstallationen separat dokumentiert |
 | Vollständige Funktionsabnahmen | Noch nicht für alle beauftragten Abläufe abgeschlossen |
 
 Die dokumentierten Werkzeuge und vorhandenen Teilprüfungen beschreiben den Entwicklungsumfang. Vollständige Funktionsabnahmen sind davon getrennt zu betrachten. Ein grüner automatisierter Prüflauf und veröffentlichte Dokumentation bestätigen für sich allein weder ein vollständiges Runtime-Paket noch eine erfolgreiche Installation.
@@ -32,4 +32,4 @@ Die [Installation](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/m
 
 ## Releasebewertung
 
-Sobald alle übrigen beauftragten Produkt-, Liefer-, Dokumentations- und Veröffentlichungspunkte erfüllt sind, wird der Release veröffentlicht und als abgeschlossen bewertet. Linux-Testserver, Testinstallation und frische Neuinstallation sind seit der Entscheidung vom 17.10.2026 vollständig aus dieser Bewertung und dem Releaseabschluss ausgenommen. Ausstehende Tests bleiben ungeprüft beziehungsweise `not_run`; ein fehlendes installierbares Produktartefakt wird dadurch nicht ersetzt.
+Die Veröffentlichung der Quellreleases Studio 6.0.0 und Slicer Server 0.1.0-alpha5 ist abgeschlossen. Die oben benannten Engine- und Supervisor-App-Pakete bleiben eigenständige offene Liefergrenzen. Linux-Testserver, Testinstallation und frische Neuinstallation sind seit der Entscheidung vom 17.10.2026 vollständig aus der Releasebewertung und dem Releaseabschluss ausgenommen. Ausstehende Tests bleiben ungeprüft beziehungsweise `not_run`.
