@@ -1,12 +1,20 @@
 - [Ultimate Slicer Server](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Home)
-- [Architektur](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Architektur)
-- [Installation mit Docker](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Docker-Installation)
-- [Home Assistant verbinden](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Home-Assistant)
-- [Profile und Engines](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Profile-und-Engines)
-- [Engine-Pakete](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Engine-Bestand)
-- [Betrieb und Wiederherstellung](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Betrieb-und-Wiederherstellung)
-- [Fehlerdiagnose](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Fehlerdiagnose)
-- [Build und Tests](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Build-und-Tests)
-- [Quellcode und Verzeichnisse](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Quellumfang)
-- [Lizenz und Nutzung](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Lizenz-und-Nutzung)
-- [Entwicklungsstand](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Entwicklungsstand)
+- **Anwender**
+  - [Home Assistant verbinden](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Home-Assistant)
+  - [Profile und Engines](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Profile-und-Engines)
+  - [Fehlerdiagnose](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Fehlerdiagnose)
+- **Administratoren**
+  - [Installation mit Docker](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Docker-Installation)
+  - [Architektur und Isolation](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Architektur)
+  - [Engine-Pakete](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Engine-Bestand)
+  - [Betrieb und Wiederherstellung](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Betrieb-und-Wiederherstellung)
+- **Entwickler**
+  - [Quellcode und Verzeichnisse](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Quellumfang)
+  - [Build und Tests](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Build-und-Tests)
+  - [Lizenz und Nutzung](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Lizenz-und-Nutzung)
+- **Stand und Abnahme**
+  - [Entwicklungsstand](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/wiki/Entwicklungsstand)
+- **Weiterführend**
+  - [Handbuch](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/main/Slicer-Server/HANDBUCH.md)
+  - [API](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/blob/main/Slicer-Server/API.md)
+  - [Veröffentlichungen](https://github.com/Taracraft/3D-Ultimate-Slicer-Server/releases)
